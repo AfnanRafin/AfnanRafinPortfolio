@@ -1,0 +1,27 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out/
+
+# build & typescript cache
+build/
+dist/
+.dist/
+*.tsbuildinfo
+next-env.d.ts
+
+# vercel
+.vercel
+
+# local env files
+.env*
+
+# logs & OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db

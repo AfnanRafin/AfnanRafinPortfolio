@@ -1,0 +1,16 @@
+HOW TO ADD YOUR CV / RESUME LATER:
+
+1. Place your PDF file in the `public/` folder as:
+   `public/resume.pdf`
+
+2. Open `src/data/portfolio.ts` and find the `resume` object:
+   ```ts
+   resume: {
+     url: "/resume.pdf",
+     label: "CV / Resume",
+     ...
+   }
+   ```
+
+3. Alternatively, paste a public Google Drive / Dropbox PDF link into `resume.url`.
+Once `resume.url` is non-empty, clicking "CV / Resume" in the header or hero opens/downloads your CV directly.
