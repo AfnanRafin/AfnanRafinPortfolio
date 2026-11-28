@@ -394,7 +394,7 @@ export const portfolioData = {
         id: "linkedin",
         label: "LinkedIn",
         handle: "Afnan Rafin",
-        href: "https://www.linkedin.com/in/afnan-rafin-0ab0b2323/",
+        href: "https://www.linkedin.com/in/afnan-rafin/",
       },
       {
         id: "email",

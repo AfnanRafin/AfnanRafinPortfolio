@@ -48,7 +48,7 @@ export function ContactSection({ onOpenResumeModal }: ContactSectionProps) {
     {
       id: "linkedin",
       label: "LinkedIn",
-      href: "https://www.linkedin.com/in/afnan-rafin-0ab0b2323/",
+      href: "https://www.linkedin.com/in/afnan-rafin/",
       icon: <SocialIcon id="linkedin" className="h-3.5 w-3.5" />,
     },
     {
