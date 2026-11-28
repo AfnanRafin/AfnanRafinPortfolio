@@ -7,7 +7,6 @@ import {
   Briefcase,
   Calendar,
   Gamepad2,
-  GraduationCap,
   MapPin,
   Terminal,
 } from "lucide-react";
@@ -345,13 +344,13 @@ export function ExperienceAndAchievements() {
             )}
           </div>
         ) : (
-          <div className="grid gap-[18px] md:grid-cols-2">
+          <div className="grid gap-[18px]">
             <motion.article
               initial={{ opacity: 0, y: 14 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.35 }}
-              className="glass-card flex min-h-[238px] flex-col justify-between rounded-[20px] p-6"
+              className="glass-card flex min-h-[220px] flex-col justify-between rounded-[20px] p-6"
             >
               <div>
                 <div className="flex items-start justify-between gap-3">
@@ -366,7 +365,7 @@ export function ExperienceAndAchievements() {
                 <h3 className="mt-4 text-[18px] font-bold tracking-[-0.02em] text-[#202a48]">
                   Professional Esports Competitor &amp; Gaming Head
                 </h3>
-                <p className="mt-2 text-[13.5px] leading-[1.65] text-[#667085]">
+                <p className="mt-2 max-w-3xl text-[13.5px] leading-[1.65] text-[#667085]">
                   Competing professionally in esports while serving as Executive
                   Head of Gaming and Junior Executive of Gaming at NITER
                   Computer Club (2024–2026). Tournament highlights and podium
@@ -380,45 +379,6 @@ export function ExperienceAndAchievements() {
                   className="accent-link inline-flex items-center gap-1 text-[12.5px] font-semibold"
                 >
                   <span>Leadership Timeline</span>
-                  <span>↗</span>
-                </a>
-              </div>
-            </motion.article>
-
-            <motion.article
-              initial={{ opacity: 0, y: 14 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ duration: 0.35, delay: 0.05 }}
-              className="glass-card flex min-h-[238px] flex-col justify-between rounded-[20px] p-6"
-            >
-              <div>
-                <div className="flex items-start justify-between gap-3">
-                  <div className="glass-icon-box flex h-[68px] w-[68px] items-center justify-center rounded-[16px] text-[#202a48]">
-                    <GraduationCap className="h-7 w-7" />
-                  </div>
-                  <span className="text-[11px] font-bold uppercase tracking-[0.06em] text-[#7a8398]">
-                    Academic · GPA 5.00
-                  </span>
-                </div>
-
-                <h3 className="mt-4 text-[18px] font-bold tracking-[-0.02em] text-[#202a48]">
-                  HSC Science Perfect GPA 5.00 — Dhaka Imperial College
-                </h3>
-                <p className="mt-2 text-[13.5px] leading-[1.65] text-[#667085]">
-                  Graduated with a perfect GPA 5.00 / 5.00 in Science (2019–2021)
-                  and currently pursuing B.Sc. in Computer Science and
-                  Engineering at NITER. Additional hackathons and honors will be
-                  updated here.
-                </p>
-              </div>
-
-              <div className="mt-5 border-t border-[#253052]/8 pt-3.5">
-                <a
-                  href="#education"
-                  className="accent-link inline-flex items-center gap-1 text-[12.5px] font-semibold"
-                >
-                  <span>Education Details</span>
                   <span>↗</span>
                 </a>
               </div>

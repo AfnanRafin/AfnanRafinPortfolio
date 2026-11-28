@@ -25,10 +25,7 @@ export function PortfolioClient() {
 
   return (
     <div id="top" suppressHydrationWarning className="min-h-screen bg-[#fafaf8] text-[#17213d]">
-      <Navbar
-        onOpenPhotoModal={() => setPhotoOpen(true)}
-        onOpenResume={() => setResumeOpen(true)}
-      />
+      <Navbar onOpenResume={() => setResumeOpen(true)} />
 
       <main>
         <HeroSection onOpenPhotoModal={() => setPhotoOpen(true)} />

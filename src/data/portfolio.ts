@@ -283,9 +283,24 @@ export const portfolioData = {
   // Space reserved for your projects! Uncomment and edit as you add repos.
   // ============================================================================
   projects: [
+    {
+      id: "afnanrafin-portfolio",
+      title: "AfnanRafin Portfolio (3D Katana)",
+      tagline: "Interactive glassmorphic portfolio featuring a 3D animated katana",
+      description:
+        "I used 3d animated katana for better looking and tested the animation is optimized or not. Also implemented glass looking UI by using the help of AI. The portfolio is built with React, TypeScript, and CSS, with a focus on performance and animation optimization.",
+      category: "Frontend",
+      status: "Open Source",
+      techStack: ["React", "TypeScript", "CSS", "Animation Optimization"],
+      highlights: [
+        "Integrated a 3D animated katana centerpiece and benchmarked animation optimization.",
+        "Designed a frosted glass-style interface using AI-assisted layout and styling.",
+      ],
+      githubUrl: "https://github.com/AfnanRafin/AfnanRafin-Portfolio",
+    },
     /*
     {
-      id: "proj-1",
+      id: "proj-2",
       title: "Project Name",
       tagline: "Short one-line summary of what it solves",
       description:

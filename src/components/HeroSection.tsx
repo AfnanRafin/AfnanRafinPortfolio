@@ -146,9 +146,9 @@ export function HeroSection({ onOpenPhotoModal }: HeroSectionProps) {
           <button
             type="button"
             onClick={onOpenPhotoModal}
-            title="Click to view full profile picture"
-            aria-label="View Afnan Rafin profile picture"
-            className="group relative block h-[240px] w-[240px] overflow-hidden rounded-full shadow-[0_24px_60px_rgba(40,49,94,0.18)] transition-shadow duration-300 hover:shadow-[0_28px_70px_rgba(40,49,94,0.24)] sm:h-[300px] sm:w-[300px] lg:h-[340px] lg:w-[340px]"
+            title="Click to open profile picture"
+            aria-label="Open Afnan Rafin profile picture"
+            className="group relative block h-[240px] w-[240px] cursor-pointer overflow-hidden rounded-full shadow-[0_24px_60px_rgba(40,49,94,0.18)] ring-1 ring-transparent transition-all duration-300 hover:shadow-[0_28px_70px_rgba(40,49,94,0.24)] hover:ring-[#5658cf]/25 sm:h-[300px] sm:w-[300px] lg:h-[340px] lg:w-[340px]"
           >
             <img
               src={profile.profileImage}

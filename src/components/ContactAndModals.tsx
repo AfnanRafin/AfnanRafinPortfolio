@@ -230,18 +230,28 @@ export function ProfilePhotoModal({ open, onClose }: PhotoModalProps) {
             onClick={(e) => e.stopPropagation()}
             className="w-full max-w-md overflow-hidden rounded-[28px] border border-white/90 bg-[#fafafc] p-4 shadow-[0_24px_70px_rgba(18,25,46,0.22)]"
           >
-            <div className="mb-3 flex items-center justify-between px-1">
+            <div className="mb-3 flex items-center justify-between gap-2 px-1">
               <span className="text-[12.5px] font-semibold text-[#202a48]">
                 {portfolioData.profile.profileCaption}
               </span>
-              <button
-                type="button"
-                onClick={onClose}
-                aria-label="Close photo preview"
-                className="flex h-8 w-8 items-center justify-center rounded-full border border-[#253052]/10 bg-white text-[#5f697f] transition-colors hover:text-[#111a35]"
-              >
-                <X className="h-4 w-4" />
-              </button>
+              <div className="flex items-center gap-2">
+                <a
+                  href={portfolioData.profile.profileImage}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="accent-link text-[11.5px] font-semibold"
+                >
+                  Open full image ↗
+                </a>
+                <button
+                  type="button"
+                  onClick={onClose}
+                  aria-label="Close photo preview"
+                  className="flex h-8 w-8 cursor-pointer items-center justify-center rounded-full border border-[#253052]/10 bg-white text-[#5f697f] transition-colors hover:text-[#111a35]"
+                >
+                  <X className="h-4 w-4" />
+                </button>
+              </div>
             </div>
             <div className="overflow-hidden rounded-[20px] bg-white">
               <img

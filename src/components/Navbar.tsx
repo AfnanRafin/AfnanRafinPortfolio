@@ -4,7 +4,6 @@ import React, { useEffect, useRef, useState } from "react";
 import {
   Award,
   Briefcase,
-  Camera,
   ChevronDown,
   Code2,
   FileText,
@@ -18,7 +17,6 @@ import {
 import { portfolioData } from "@/data/portfolio";
 
 interface NavbarProps {
-  onOpenPhotoModal: () => void;
   onOpenResume: () => void;
 }
 
@@ -32,7 +30,7 @@ const mainNavItems = [
   { label: "Contact", href: "#contact", icon: Mail },
 ];
 
-export function Navbar({ onOpenPhotoModal, onOpenResume }: NavbarProps) {
+export function Navbar({ onOpenResume }: NavbarProps) {
   const [hidden, setHidden] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
   const [moreOpen, setMoreOpen] = useState(false);
@@ -146,17 +144,6 @@ export function Navbar({ onOpenPhotoModal, onOpenResume }: NavbarProps) {
                   <FileText className="h-3.5 w-3.5" />
                   <span>CV / Resume</span>
                 </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setMoreOpen(false);
-                    onOpenPhotoModal();
-                  }}
-                  className="flex w-full items-center gap-2 rounded-[10px] px-3 py-2 text-left text-[12px] font-semibold text-[#4d5875] transition-colors hover:bg-[#5b5cf0]/10 hover:text-[#4f50d8]"
-                >
-                  <Camera className="h-3.5 w-3.5" />
-                  <span>Profile Picture</span>
-                </button>
                 <a
                   href="https://github.com/AfnanRafin"
                   target="_blank"
@@ -168,7 +155,7 @@ export function Navbar({ onOpenPhotoModal, onOpenResume }: NavbarProps) {
                   <span>↗</span>
                 </a>
                 <a
-                  href="https://www.linkedin.com/in/afnan-rafin-0ab0b2323/"
+                  href="https://www.linkedin.com/in/afnan-rafin/"
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => setMoreOpen(false)}

@@ -116,7 +116,11 @@ export function SkillsAndProjects() {
         />
 
         {projects.length > 0 ? (
-          <div className="grid gap-[18px] md:grid-cols-2 lg:grid-cols-3">
+          <div
+            className={`grid gap-[18px] md:grid-cols-2 ${
+              projects.length >= 3 ? "lg:grid-cols-3" : ""
+            }`}
+          >
             {projects.map((project, idx) => {
               const isOpen = !!expandedProjects[project.id];
               return (
@@ -193,6 +197,51 @@ export function SkillsAndProjects() {
                 </motion.article>
               );
             })}
+
+            {projects.length === 1 && (
+              <motion.article
+                initial={{ opacity: 0, y: 14 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.35, delay: 0.05 }}
+                className="glass-card flex flex-col justify-between rounded-[20px] p-[22px]"
+              >
+                <div>
+                  <div className="flex items-start justify-between gap-3">
+                    <div className="glass-icon-box flex h-[50px] w-[50px] items-center justify-center rounded-[14px] text-[#202a48]">
+                      <Server className="h-5 w-5" />
+                    </div>
+                    <span className="text-[10.5px] font-bold uppercase tracking-[0.08em] text-[#7a8398]">
+                      NEXT BUILD · RESERVED
+                    </span>
+                  </div>
+
+                  <h3 className="mt-4 text-[19px] font-bold tracking-[-0.02em] text-[#202a48]">
+                    Python &amp; Full-Stack Builds Coming Soon
+                  </h3>
+                  <p className="mt-2 text-[13.5px] leading-[1.62] text-[#667085]">
+                    Dedicated slot ready for upcoming Django REST, FastAPI,
+                    PostgreSQL, and Next.js web projects.
+                  </p>
+
+                  <div className="mt-4 text-[12px] font-medium text-[#737d92]">
+                    Python · Django REST · FastAPI · PostgreSQL · Next.js
+                  </div>
+                </div>
+
+                <div className="mt-5 border-t border-[#253052]/8 pt-3.5">
+                  <a
+                    href="https://github.com/AfnanRafin"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="accent-link inline-flex items-center gap-1 text-[12.5px] font-semibold"
+                  >
+                    <span>View @AfnanRafin</span>
+                    <span>↗</span>
+                  </a>
+                </div>
+              </motion.article>
+            )}
           </div>
         ) : (
           <div className="grid gap-[18px] md:grid-cols-2">
